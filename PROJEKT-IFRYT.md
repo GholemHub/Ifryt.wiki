@@ -25,6 +25,12 @@ Ma to ustanawiać wyraźną relację między nami a światem gry. To my jesteśm
 
 ***
 
+# **TECHNOLOGIA**
+
+Projekt robimy w Unreal Engine 5.7
+
+***
+
 # **GAMEPLAY**
 
 ## **Struktura poziomów**
