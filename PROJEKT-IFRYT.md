@@ -24,3 +24,9 @@ Gracz - zły demon, posługujący się ognistym, ociekającym lawą arsenałem b
 
 Design gracza i jego broni ma być kontrastem dla przyjaźnie wyglądającego otoczenia i przeciwników
 Ma to ustanawiać wyraźną relację między nami a światem gry. To my jesteśmy złodupcami a leśne, spokojne z natury istoty próbują jedynie bronić siebie i swojego lasu
+
+
+### GAMEPLAY
+
+**Struktura poziomów**
+
